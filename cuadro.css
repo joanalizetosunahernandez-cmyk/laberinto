@@ -1,0 +1,50 @@
+.laberinto{
+    text-align: center;
+}
+.cuadro{
+  width: 50px;
+  height: 50px;
+  background: red;
+  position: absolute;
+  animation: mymove 12s infinite;
+  top:415px;
+  left:500px;
+
+}
+
+@keyframes mymove {
+ 0%   {top: 415px; left: 500px; background: red; border-radius: 0%;}
+ 5%   {top: 415px; left: 560px; background: red;}
+ 10%   {top: 340px; left: 560px; background: red; border-radius: 65%;}
+ 15%   {top: 340px; left: 625px; background: red;}
+ 20%   {top: 485px; left: 630px; background: red;}
+ 25%   {top: 485px; left: 700px; background: red;}
+ 30%   {top: 410px; left: 700px; background: red;}
+ 35%   {top: 410px; left: 780px; background: red;}
+ 40%   {top: 485px; left: 780px; background: red;}
+ 45%   {top: 485px; left: 925px; background: red;}
+ 50%   {top: 330px; left: 925px; background: red;}
+ 55%   {top: 330px; left: 780px; background: red;}
+ 60%   {top: 185px; left: 780px; background: red;}
+ 65%   {top: 185px; left: 855px; background: red;}
+ 70%   {top: 110px; left: 855px; background: red;}
+ 75%   {top: 110px; left: 700px; background: red;border-radius: 65%;}
+ 80%   {top: 50px; left: 700px; background: red; border-radius: 0%;}
+ 90%   {top: 50px; left: 700px; background: red; border-radius: 0%;}
+ 100%  {top: 50px; left: 700px; background: red; border-radius: 0%;}
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
